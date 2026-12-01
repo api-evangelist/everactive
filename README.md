@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Everactive is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Everactive provides self‑powered IoT sensor solutions that harvest ambient energy to enable battery‑free, long‑life wireless devices. Their silicon chips integrate energy harvesting, processing, and low‑power wake‑up radios for Wi‑Fi, Bluetooth, sub‑GHz and emerging 5G IoT standards, allowing continuous data transmission without battery replacement. The company focuses on ambient‑IoT applications across industrial, environmental, and consumer markets, delivering scalable, maintenance‑free sensor networks.
+
+**Areas:** Company · IoT · Sensors · EnergyHarvesting · AmbientComputing
+
+## Everactive on APIs.io
+
+Everything profiled for Everactive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/everactive/](https://apis.io/providers/everactive/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Everactive Config API](https://apis.io/apis/everactive/everactive-config-api/) — Endpoints related to appliance configuration.
+- [Everactive Evergateways API](https://apis.io/apis/everactive/everactive-evergateways-api/) — Endpoints related to managing and viewing Evergateways.
+- [Everactive Eversensors API](https://apis.io/apis/everactive/everactive-eversensors-api/) — Endpoints related to managing and viewing data for Eversensors.
+- [Everactive Fulltime Waveform API](https://apis.io/apis/everactive/everactive-fulltime-waveform-api/) — Endpoints related to fulltime waveform (FTWF) support.
+- [Everactive Gateways API](https://apis.io/apis/everactive/everactive-gateways-api/) — Endpoints related to gateways.
+- [Everactive Health API](https://apis.io/apis/everactive/everactive-health-api/) — Endpoints related to the health of the API.
+- [Everactive Management API](https://apis.io/apis/everactive/everactive-management-api/) — Gateway management endpoints
+- [Everactive Mqtt API](https://apis.io/apis/everactive/everactive-mqtt-api/) — Endpoints related to managing and viewing MQTT subscriptions.
+- [Everactive Network API](https://apis.io/apis/everactive/everactive-network-api/) — Gateway Network Configuration
+- [Everactive Sensors API](https://apis.io/apis/everactive/everactive-sensors-api/) — Endpoints related to sensors.
+- [Everactive Webhooks API](https://apis.io/apis/everactive/everactive-webhooks-api/) — Endpoints related to managing and viewing HTTP Webhook subscriptions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Everactive Webhooks](https://apis.io/asyncapis/everactive/everactive-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Everactive Agentic Access](https://apis.io/agentic-access/everactive/everactive-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Everactive Context](https://apis.io/jsonld/everactive/everactive-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Everactive API Rules](https://apis.io/rules/everactive/everactive-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Everactive Authentication](https://apis.io/security/everactive/everactive-authentication/)
+- [Everactive Domain Security](https://apis.io/security/everactive/everactive-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Everactive Scopes](https://apis.io/scopes/everactive/everactive-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://everactive.com/)
+- [Documentation](https://docs.api.everactive.com/)
+
+## API Evangelist rating
+
+**Kin Score 44.2** — developing · rubric 0.27.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 66.0 |
+| Contract governance | 62.7 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 13.2 |
+
+**Agent readiness 44.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/everactive/](https://apis.io/providers/everactive/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Everactive: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/everactive/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
